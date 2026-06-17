@@ -1,0 +1,1430 @@
+@import url("https://fonts.googleapis.com/css2?family=Italiana&family=Kaisei+Decol&family=Katibeh&family=Kotta+One&family=Nanum+Myeongjo&display=swap");
+
+:root {
+  --text: #fff;
+  --cor-fundo: #5a1331;
+  --cor-fundo-50: rgba(90, 19, 49, 0.5);
+  --cor-fundo-20: rgba(90, 19, 49, 0.2);
+  --cor-fundo-80: rgba(90, 19, 49, 0.8) --sombra: 0 8px 30px rgba(0, 0, 0, 0.2);
+  --colorPreto: #000;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-text: #000;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url("../img/background.png");
+  color: var(--color-preto);
+}
+
+.navbar {
+  background-color: var(--cor-fundo);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  padding-bottom: 20px;
+  padding-left: 230px;
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.italiana {
+  font-family: "Italiana", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+}
+
+.nanum-myeongjo-regular {
+  font-family: "Nanum Myeongjo", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.katibeh-regular {
+  font-family: "Katibeh", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.kotta-one-regular {
+  font-family: "Kotta One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bemVindo {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/3\ pizzas.png");
+
+  background-size: cover;
+  background-position: 0 -90px;
+  height: 1800px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  & h1 {
+    font-size: 100px;
+  }
+}
+
+.kaisei {
+  font-family: "Kaisei Decol", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--text);
+}
+
+.corFundo {
+  background-color: var(--cor-fundo);
+  font-size: 40px;
+  padding: 30px 40px;
+  border-style: solid;
+  border-color: var(--text);
+  border-width: 3px;
+  border-radius: 60px;
+}
+
+.btn-Pedido {
+  background-color: var(--cor-fundo);
+  color: var(--text);
+  font-family: "Italiana", serif;
+  font-size: 70px;
+  padding: 50px 100px;
+  border: 2px solid var(--text);
+  border-radius: 80px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-Pedido:hover {
+  background-color: var(--text);
+  transform: scale(1.05);
+  color: var(--cor-fundo);
+  border: 2px solid var(--cor-fundo);
+}
+
+/*Ofertas*/
+.Ofertas {
+  text-align: center;
+  margin-top: 80px;
+  font-size: 50px;
+  font-family: "Nanum Myeongjo", serif;
+  color: var(--cor-fundo);
+}
+
+.Ofertas p {
+  font-size: 60px;
+  margin-top: 0px;
+  font-family: "Katibeh";
+  color: var(--cor-fundo);
+}
+
+.categorias {
+  width: 100%;
+  height: 180px;
+  background: rgba(118, 50, 81, 0.92);
+  background-image: url("pizza-pattern.png");
+  background-size: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 280px;
+}
+
+.btn {
+  width: 400px;
+  height: 90px;
+  border-radius: 30px;
+  border: 2px solid var(--text);
+  font-family: "Italiana", serif;
+  font-size: 32px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--cor-fundo);
+  color: var(--text);
+}
+
+/* Calabresa */
+
+.centerCard {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.carD {
+  width: 1000px;
+  height: 1200px;
+  background: rgba(248, 243, 240, 0.75);
+  border: 2px solid var(--cor-fundo);
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.desconto {
+  width: 950px;
+  height: 120px;
+  background: var(--cor-fundo);
+  clip-path: polygon(0 0, 84% 0, 100% 50%, 84% 100%, 0 100%);
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+.desconto span {
+  color: var(--text);
+  font-size: 70px;
+  font-family: sans-serif;
+}
+
+.conteudo {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+/* esquerda */
+.esquerda {
+  padding: 20px 50px;
+}
+
+.esquerda h2 {
+  color: var(--cor-fundo);
+  font-size: 80px;
+  font-family: "Italiana";
+}
+
+.esquerda p {
+  margin-top: 60px;
+  color: var(--cor-fundo);
+  font-size: 45px;
+  line-height: 1.4;
+  font-family: "Italiana";
+}
+
+.esquerda h3 {
+  margin-top: 100px;
+  color: var(--cor-fundo);
+  font-size: 75px;
+}
+
+.economize {
+  margin-top: 50px;
+
+  width: 400px;
+  height: 150px;
+  font-size: 200px;
+  background: var(--cor-fundo);
+  border-radius: 12px;
+
+  color: var(--text);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.economize small {
+  font-size: 25px;
+}
+
+.economize strong {
+  font-size: 30px;
+}
+
+/* botão */
+.adicionar {
+  margin-top: 70px;
+
+  width: 500px;
+  height: 120px;
+
+  background: var(--text);
+
+  border: 3px solid var(--cor-fundo);
+  border-radius: 70px;
+
+  color: var(--cor-fundo);
+  font-size: 70px;
+
+  cursor: pointer;
+}
+
+.adicionar:hover {
+  background-color: var(--text);
+  transform: scale(1.06);
+  color: var(--cor-fundo);
+  border: 2px solid var(--cor-fundo);
+}
+
+.direita {
+  width: 60%;
+  height: 500px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.direita img {
+  width: 100%;
+  height: 100%;
+  border-radius: 40px;
+  object-fit: cover;
+  margin-right: 20px;
+  margin-top: 200px;
+  transform: translateX(-60px);
+}
+
+
+
+.bt-pedido {
+  /* position: relative; */
+  width: 700px;
+  height: 125px;
+  background: var(--cor-fundo);
+  border-radius: 70px;
+  border: none;
+  color: var(--text);
+  justify-content: center;
+  margin-top: 70px;
+  font-family: serif;
+  text-align: center;
+  display: flex;
+  
+}
+
+.bt-pedido i {
+  font-size: 70px;
+}
+.bt-pedido img {
+  position: absolute;
+  left: 130px;
+  top: 50%;
+  transform: translateY(-60%);
+  width: 70px;
+}
+
+.bt-pecaAgora {
+  font-size: 40px;
+  font-family: "Nanum Myeongjo" serif;
+}
+
+.bt-pedido:hover {
+  background-color: #7e0940;
+  transform: scale(1.06);
+  color: var(--text);
+  border: 2px solid var(--cor-fundo);
+}
+
+/* Mais Pedidos */
+.maisP {
+  text-align: center;
+  margin-top: 200px;
+  font-size: 50px;
+  font-family: "Nanum Myeongjo", serif;
+  color: var(--cor-fundo);
+}
+
+.maisP p {
+  font-size: 60px;
+  margin-top: 130px;
+  font-family: "Katibeh";
+  color: var(--cor-fundo);
+}
+
+.texto-tombado {
+  position: absolute;
+  top: 5370px; /* sobe */
+  right: 600px; /* vai para a direita */
+
+  /* Inclinação */
+  transform: rotate(-8deg);
+  font-family: "Kotta One", serif;
+  font-size: 30px;
+  color: var(--cor-fundo);
+  line-height: 1.1;
+  width: fit-content;
+}
+
+.coracao {
+  color: var(--cor-fundo);
+  width: 30px;
+}
+
+.Container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.cards {
+  width: 600px;
+  background: #e8dcd4;
+  border: 2px solid #5a1331;
+  border-radius: 45px;
+  padding: 25px;
+  position: relative;
+}
+
+.cards img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.numero {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  width: 90px;
+  height: 90px;
+
+  background: var(--cor-fundo);
+  color: var(--text);
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 50px;
+}
+
+.Conteudo h2 {
+  margin-top: 25px;
+  font-size: 55px;
+  color: var(--colorPreto);
+  font-weight: 400;
+}
+
+.Conteudo p {
+  margin-top: 20px;
+  color: var(--cor-fundo);
+  font-size: 28px;
+  line-height: 1.4;
+}
+
+.conteudo a{
+  text-decoration: none;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+
+}
+.rodape {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.preco {
+  color: var(--cor-fundo);
+  font-size: 16px;
+}
+
+button {
+  border: none;
+  background: #6d0837;
+  color: var(--text);
+  padding: 18px 40px;
+  border-radius: 50px;
+  font-size: 32px;
+  cursor: pointer;
+  transition:
+    background-color 0.4s ease,
+    transform 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--text);
+  transform: scale(1.06);
+  color: var(--cor-fundo);
+  border: 2px solid #7e0940;
+  transition:
+    background-color 1s ease,
+    transform 0.5s ease;
+}
+
+/* Banner */
+.banner-cardapio {
+  width: 1500px;
+  margin: auto;
+  margin-top: 40px;
+
+  border: 2px solid var(--cor-fundo);
+  border-radius: 40px;
+
+  padding: 25px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--text);
+}
+
+.texto-banner h2 {
+  color: var(--cor-fundo);
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.texto-banner p {
+  color: var(--cor-fundo);
+  font-size: 40px;
+}
+
+.btn-cardapio {
+  background: var(--cor-fundo);
+  color: var(--text);
+
+  border: none;
+  border-radius: 30px;
+
+  width: 500px;
+  height: 110px;
+
+  font-size: 35px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-cardapio:hover {
+  background-color: var(--text);
+  transform: scale(1.06);
+  color: var(--cor-fundo);
+  border: 2px solid #7e0940;
+}
+
+.btn-cardapio i {
+  font-size: 50px;
+}
+
+/* Benefícios */
+
+.vantagens {
+  width: 1400px;
+  height: 320px;
+
+  background: var(--cor-fundo);
+
+  margin: 80px auto;
+
+  border-radius: 40px;
+
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.Item img {
+  width: 100px;
+  margin-top: 0.1px;
+}
+
+.Item {
+  width: 250px;
+  text-align: center;
+  color: var(--text);
+}
+
+.Item i {
+  font-size: 70px;
+}
+
+.Item h3 {
+  font-size: 28px;
+  margin: 15px 0;
+}
+
+.Item p {
+  font-size: 18px;
+}
+
+.linha {
+  width: 1px;
+  height: 200px;
+  background: var(--text);
+}
+
+/* LOCALIZACAO */
+
+.Localizacao {
+  text-align: center;
+  margin-top: 200px;
+  font-size: 50px;
+  font-family: "Nanum Myeongjo", serif;
+  color: var(--cor-fundo);
+}
+
+.mapa {
+  width: 80px;
+  position: relative;
+  top: 15px;
+}
+
+/*mapa*/
+iframe {
+  width: 60%;
+  margin-top: 40px;
+  height: 700px;
+  border: var(--colorPreto);
+  border-radius: 40px;
+}
+
+/* CARDAPIO */
+.livia {
+  display: grid;
+  grid-template-columns: repeat(3, 280px);
+  justify-content: center;
+  gap: 400px;
+  margin-left: -300px;
+}
+
+.crads {
+  width: 500px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 200px;
+  flex: 0 0 auto;
+}
+
+.crad {
+  background-color: rgba(70, 2, 33, 0.884);
+  width: 600px;
+  height: 600px;
+  border-radius: 30px;
+  min-height: 550px;
+  text-align: center;
+}
+
+.crad img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.numero {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  width: 90px;
+  height: 90px;
+  color: var(--text);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+}
+
+.cardapio h2 {
+  margin-top: 95px;
+  color: var(--cor-fundo);
+  font-weight: 400;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 70px;
+}
+
+.cardapio p {
+  font-size: 60px;
+  text-align: center;
+  color: var(--cor-fundo);
+}
+
+.valor {
+  color: var(--cor-fundo);
+  font-size: 60px;
+  background-color: var(--text);
+}
+
+.ingredientes {
+  font-size: 030px;
+  margin-top: 20px;
+  color: var(--text);
+}
+
+/* Cardapio Doce */
+.cardapioDoce h2 {
+  margin-top: 700px;
+  color: var(--cor-fundo);
+  font-weight: 400;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 70px;
+}
+
+.cardapioDoce p {
+  font-size: 60px;
+  text-align: center;
+  color: var(--cor-fundo);
+}
+
+/* PIZZAS CONGELADAS */
+.congeladas {
+  text-align: center;
+  padding: 60px 20px;
+  align-items: stretch;
+}
+
+.congeladas h1 {
+  text-align: center;
+  margin-top: 200px;
+  font-size: 80px;
+  font-family: "Nanum Myeongjo", serif;
+  color: var(--cor-fundo);
+}
+
+.congeladas p {
+  width: 700px;
+  max-width: 90%;
+  margin: 60px auto 0;
+  font-size: 2rem;
+  color: var(--color-text);
+  line-height: 1.6;
+  border-radius: 10px;
+}
+
+.sabores {
+  width: 50%;
+  background: var(--cor-fundo);
+  border-radius: 50px;
+  padding: 50px 40px;
+  color: white;
+}
+
+.landau {
+  gap: 100px;
+  display: flex;
+  justify-content: center;
+}
+
+.cont {
+  width: 20%;
+  min-height: 900px;
+  padding: 40px;
+  background: rgba(70, 2, 33, 0.884);
+  color: var(--text);
+  border-radius: 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  color: var(--text);
+  /* text-align: center; */
+  position: relative;
+}
+
+.preco-box {
+  text-align: center;
+}
+
+.card-pizza h2 {
+  font-size: 4rem;
+  font-family: "Cormorant Garamond", serif;
+  margin: 20px 0;
+}
+
+.subtitulo {
+  font-size: 1.4rem;
+  line-height: 1.4;
+  margin-bottom: 80px;
+}
+
+.card-congeladas ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.card-congeladas {
+  font-size: 1.5rem;
+  margin-bottom: 40px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.beneficios i {
+  font-size: 30px;
+  margin-right: 5px;
+}
+
+.beneficios p {
+  font-size: 25px;
+}
+.bene {
+  margin-bottom: 20px;
+}
+
+.preco-box p {
+  font-size: 25px;
+}
+
+.preco {
+  margin-top: 100px;
+  border: 3px solid var(--text);
+  border-radius: 25px;
+  padding: 25px;
+}
+
+.preco span {
+  display: block;
+  font-size: 1.2rem;
+}
+
+.preco strong {
+  display: block;
+  font-size: 3.5rem;
+  font-family: "Cormorant Garamond", serif;
+}
+
+.preco small {
+  display: block;
+  font-size: 1.1rem;
+}
+
+.sabores h2 {
+  text-align: center;
+  font-size: 55px;
+  font-family: "Times New Roman";
+  margin-bottom: 10px;
+}
+
+.sabores p {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 80px;
+}
+
+.crds {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.crd {
+  width: 30%;
+}
+
+.crd h3 {
+  font-size: 48px;
+  font-family: "Times New Roman";
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.crd img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 40px;
+  display: block;
+  margin: auto;
+}
+
+.ingredientes {
+  margin-top: 30px;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.congelada {
+  margin-top: 90px;
+  font-size: 24px;
+}
+
+.linha {
+  width: 2px;
+  height: 10000px;
+  background: var(--text);
+  align-self: stretch;
+}
+
+/* banner */
+.banne-pizza {
+  width: 360px;
+  background: rgba(101, 15, 50, 0.9);
+  border-radius: 30px;
+  padding: 35px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.banne-pizza img {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+.banne-pizza h2 {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.subtitulo {
+  font-size: 20px;
+  margin-bottom: 60px;
+}
+
+.Vantagens {
+  display: flex;
+  flex-direction: column;
+  font-size: 24px;
+  margin-left: -30px;
+  font-style: "Josefin Sans";
+}
+
+.preco-box {
+  margin-top: 60px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 25px;
+  padding: 30px;
+}
+
+.preco-box span {
+  font-size: 20px;
+}
+
+.preco-box h3 {
+  font-size: 55px;
+  margin: 10px 0;
+}
+
+.preco-box small {
+  display: block;
+  margin-bottom: 25px;
+}
+
+.card-congeladas {
+  display: block;
+  text-align: center;
+}
+
+.card-congeladas i {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+/* preparo */
+.dicas-preparo {
+  max-width: 1600px;
+  margin: 50px auto;
+  padding: 30px 50px;
+  background: var(--text);
+  border: 2px solid var(--cor-fundo);
+  border-radius: 40px;
+}
+
+.dicas-preparo h2 {
+  text-align: center;
+  font-size: 3rem;
+  color: var(--cor-fundo);
+  margin-bottom: 40px;
+}
+
+.passos {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.passo {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  flex: 1;
+}
+
+.icone {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.passo p {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+
+.passo strong {
+  color: var(--cor-fundo);
+}
+
+/* BOX SAPORE */
+.box {
+  text-align: center;
+  margin-top: 200px;
+  font-size: 80px;
+  font-family: "Nanum Myeongjo", serif;
+  color: var(--cor-fundo);
+}
+.box img {
+  text-align: center;
+}
+
+.box p {
+  width: 700px;
+  margin: 60px auto 0;
+  font-size: 2rem;
+  color: black;
+  line-height: 1.6;
+  border-radius: 10px;
+  margin-top: 40px;
+}
+
+.box-sapore-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  max-width: 100%;
+  margin: 0 auto;
+  margin-right: 30px;
+}
+
+.sabores-panel {
+  background-color: rgba(70, 2, 33, 0.884);
+  border-radius: 20px;
+  padding: 30px;
+  box-sizing: border-box;
+  justify-content: space-between;
+  margin-left: 30px;
+}
+
+/* ==========================================================================
+   SOLUÇÃO DEFINITIVA: CRUZ CENTRALIZADA E CORRIGIDA
+   ========================================================================== */
+
+/* 1. Força as duas colunas a terem exatamente o mesmo tamanho (50% cada) */
+.sabores-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr) !important; /* Duas colunas idênticas */
+  gap: 0 !important; /* Remove qualquer espaçamento que duplique a linha */
+  width: 100%;
+}
+
+/* 2. Reseta as bordas de todos os cards */
+.sabores-grid .sabor-card {
+  display: flex;
+  gap: 20px;
+  padding: 35px;
+  box-sizing: border-box;
+  border: none !important;
+  position: relative; /* Ajuda no alinhamento do navegador */
+}
+
+/* 3. Apenas os cards do lado ESQUERDO (1 e 3) ganham a linha na direita */
+.sabores-grid .sabor-card:nth-child(1),
+.sabores-grid .sabor-card:nth-child(3) {
+  border-right: 1px solid rgba(255, 255, 255, 1) !important;
+}
+
+/* 4. Apenas os cards do TOPO (1 e 2) ganham a linha embaixo */
+.sabores-grid .sabor-card:nth-child(1),
+.sabores-grid .sabor-card:nth-child(2) {
+  border-bottom: 1px solid rgba(255, 255, 255, 1) !important;
+}
+
+.resumo-panel .icon-presente i {
+  font-size: 50px;
+}
+
+.resumo-detalhes i {
+  font-size: 30px;
+}
+
+.resumo-detalhes li {
+  font-size: 30px;
+}
+
+.sabores-header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.sabores-header h2 {
+  background-color: var(--cor-fundo);
+  color: var(--cor-fundo);
+  padding: 10px 40px;
+  border-radius: 30px;
+  font-size: 2.5rem;
+  margin: 0;
+  background-color: #e8dcd4;
+}
+
+.sabores-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px 40px;
+}
+
+.sabores-panel .sabor-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.sabor-card {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.sabor-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.sabor-card:first-child .sabor-img {
+  border-color: var(--cor-fundo);
+}
+
+.sabor-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  color: var(--text);
+}
+
+.sabor-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.1rem;
+}
+
+.sabor-info p {
+  margin: 0 0 15px 0;
+  font-size: 2rem;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+/* Botão Altere o Sabor */
+.btn-alterar {
+  background-color: var(--text);
+  color: var(--cor-fundo);
+  border: 5px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  align-self: flex-start;
+  transition: opacity 0.2s;
+}
+
+.resumo-panel {
+  background-color: rgba(70, 2, 33, 0.884);
+  border-radius: 20px;
+  padding: 40px 30px;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.resumo-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.icon-presente {
+  font-size: 2rem;
+}
+
+.resumo-header h2 {
+  margin: 10px 0 0 0;
+  font-size: 3rem;
+}
+
+.resumo-detalhes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.resumo-detalhes li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+  margin-top: 50px;
+}
+
+.divisor {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--text);
+  margin: 10px;
+}
+
+.preco-container {
+  display: flex;
+  align-items: flex-start;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.moeda {
+  font-size: 2rem;
+  margin-top: 5px;
+}
+
+.valor {
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+/* PANINOS */
+
+.Paninos {
+  text-align: center;
+  margin-top: 200px;
+  font-size: 50px;
+  font-family: "Nanum Myeongjo", serif;
+  color: var(--cor-fundo);
+}
+.panino-card {
+  background: rgba(70, 2, 33, 0.884);
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+  margin-top: 60px;
+  color: var(--text);
+}
+
+.panino-card button,
+i {
+  align-items: center;
+}
+
+.panino-card img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.info {
+  margin-top: 20px;
+}
+
+.info h2 {
+  font-size: 32px;
+}
+
+.info span {
+  font-size: 36px;
+  font-weight: bold;
+}
+.controles i {
+  font-size: 50px;
+}
+
+.controles button {
+  text-align: center;
+  width: 400px;
+}
+
+.movi {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 25px;
+}
+
+.controles {
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* SOBRE NOS */
+
+.sobreNos {
+  position: relative;
+  max-width: 1400px;
+  margin: 100px auto;
+}
+
+.titulo-flutuante {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--cor-fundo);
+  padding: 15px 60px;
+  border-radius: 30px;
+  z-index: 10;
+}
+
+.titulo-flutuante h1 {
+  margin-top: 60px;
+  margin: 0;
+  color: var(--text);
+  font-size: 42px;
+  font-family: "Akaya Telivigala", cursive;
+}
+
+.moldura {
+  background: #47092399;
+  padding: 40px;
+  border-radius: 50px;
+}
+
+.moldura img {
+  width: 100%;
+  display: block;
+
+  border-radius: 35px;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 500px;
+  background: rgba(70, 2, 33, 0.884);
+  color: var(--text);
+}
+
+.footer-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 50px 80px;
+}
+
+.footer-col {
+  text-align: center;
+}
+
+.footer-col h3 {
+  font-size: 45px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.footer-col p {
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.links {
+  display: flex;
+  gap: 50px;
+}
+
+.links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 28px;
+}
+
+.redes {
+  display: flex;
+  gap: 50px;
+}
+
+.redes img {
+  width: 50px;
+  height: auto;
+  color: var(--text);
+}
+
+.linha {
+  width: 2px;
+  height: 300px;
+  margin-top: 55px;
+  background: var(--text);
+}
+
+.footer-bottom {
+  background: var(--cor-fundo);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 25px;
+}
+
+.footer-bottom p {
+  font-size: 30px;
+}
+
+.modo {
+  position: relative;
+  width: 120px;
+  height: 60px;
+  border: 5px solid var(--text);
+  border-radius: 50px;
+  background: transparent;
+  right: 900px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  padding-left: 12px;
+}
+.modo:hover {
+  background-color: #7e0940;
+  transform: scale(1.06);
+  color: var(--text);
+  border: 2px solid var(--text);
+}
+
+.modo img {
+  width: 36px;
+  height: 36px;
+  font-size: 24px;
+  color: var(--text);
+  right: 80px;
+}
